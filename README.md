@@ -5,31 +5,46 @@ This project implements a Natural Language Processing (NLP) pipeline to classify
 
 ## Directory Structure
 cmse492_project/
+
+
 ├── README.md # Project overview and documentation
+
 
 ├── .gitignore # Git ignore rules for Python/ML projects
 
+
 ├── requirements.txt # Python dependencies and packages
+
 
 ├── data/ # Data directory
 
+
 │ ├── raw/ # Original, immutable data from Kaggle
+
 
 │ └── processed/ # Cleaned, transformed, and processed data
 
+
 ├── notebooks/ # Jupyter notebooks for analysis
+
 
 │ └── exploratory/ # Exploratory data analysis and prototyping
 
+
 ├── src/ # Source code modules
+
 
 │ ├── preprocessing/ # Data cleaning and text preprocessing scripts
 
+
 │ ├── models/ # Machine learning model implementations
+
 
 │ └── evaluation/ # Model evaluation and performance metrics
 
+
 ├── figures/ # Generated plots, charts, and visualizations
+
 
 └── docs/ # Project documentation and reports
 
