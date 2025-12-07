@@ -27,16 +27,13 @@ cmse492_project/
 ├── data/ # Data directory
 
 
-│ ├── raw/ # Original, immutable data from Kaggle
-
-
-│ └── processed/ # Cleaned, transformed, and processed data
+│ └── Breast_Cancer.csv
 
 
 ├── notebooks/ # Jupyter notebooks for analysis
 
 
-│ └── exploratory/ # Exploratory data analysis and prototyping
+│ └── exploratory/ # Exploratory data analysis
 
 
 ├── src/ # Source code modules
@@ -56,35 +53,56 @@ cmse492_project/
 
 └── docs/ # Project documentation and reports
 
-### Install required dependencies:
+## Models Implemented
+1. **Linear Regression with Polynomial Features & Ridge Regularization**
+   - Simple, interpretable baseline
+   - Polynomial degree: 1-2
+   - L2 regularization (Ridge)
 
-pip install -r requirements.txt
+2. **Random Forest Regressor**
+   - Ensemble of decision trees
+   - Hyperparameter tuning for tree depth and count
 
-### Download NLTK data resources:
+3. **Neural Network (MLPRegressor)**
+   - Multi-layer perceptron
+   - 1-2 hidden layers, ReLU activation
+   - L2 regularization
 
-python
-import nltk
-nltk.download('stopwords')
-nltk.download('punkt')
-nltk.download('vader_lexicon')
+## Results Summary
+| Model | RMSE (mm) | MAE (mm) | R² | Training Time (s) |
+|-------|-----------|----------|-----|-------------------|
+| Linear Regression | 10.92 | 7.16 | 0.765 | 0.0039 |
+| Random Forest | 11.26 | 7.11 | 0.750 | 0.4787 |
+| Neural Network | 10.99 | 7.08 | 0.762 | 2.0215 |
 
-## Dependencies
-All required Python packages are listed in requirements.txt and include:
+**Best Model:** Linear Regression (lowest RMSE, fastest training, most interpretable)
 
-pandas, numpy for data manipulation
+## Key Findings
+- Simple linear models outperformed more complex approaches
+- Most important features: T Stage, AJCC Stage, positive lymph nodes
+- Clinical interpretability is crucial for medical applications
+- Model achieves clinically relevant accuracy (~11 mm RMSE)
 
-scikit-learn for machine learning
+## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yourusername/cmse492_project.git
+   cd cmse492_project
 
-matplotlib, seaborn for visualization
+Install dependencies:
+   pip install -r requirements.txt
 
-nltk for natural language processing
+Course Information
+Course: CMSE 492 - Machine Learning
+University: Michigan State University
+Semester: Fall 2025
 
-wordcloud for text visualization
+Author
+Shanze Owais
+Department of Computational Mathematics, Science and Engineering
+Michigan State University
 
-jupyter for notebook environment
+License
+This project is for academic purposes as part of CMSE 492 coursework.
 
-## Data Source
-
-https://www.kaggle.com/datasets/kazanova/sentiment140
-
-This dataset is the Kaggle Sentiment140 Dataset that contains 1.6 million tweets with sentiment labels.
+   
