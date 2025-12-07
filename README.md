@@ -1,7 +1,15 @@
-# CMSE 492: Tweet Sentiment Classification
+# Breast Cancer Tumor Size Prediction
 
-## Project Description
-This project implements a Natural Language Processing (NLP) pipeline to classify tweet sentiments as Positive, Negative, or Neutral. Using Logistic Regression with TF-IDF feature extraction, the model analyzes social media data to understand public sentiment patterns. The project demonstrates comprehensive machine learning workflows from data preprocessing to model evaluation and visualization.
+## Project Overview
+This project implements machine learning models to predict breast cancer tumor size (in millimeters) from clinical and demographic data. Using a dataset from the SEER Program of the NCI, three regression models were developed and compared: Linear Regression with Ridge regularization, Random Forest, and Neural Network.
+
+## Dataset
+- **Source:** Surveillance, Epidemiology, and End Results (SEER) Program, NCI
+- **Sample size:** 4,024 female patients with breast cancer (2006-2010)
+- **Features:** 15 clinical and demographic variables
+- **Target:** Tumor size in millimeters
+- **Dataset reference:** Jing Teng, "SEER Breast Cancer Data," IEEE Dataport (2019)
+
 
 ## Directory Structure
 cmse492_project/
